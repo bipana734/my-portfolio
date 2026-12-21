@@ -405,7 +405,7 @@ section {
 }
 
 /* About me Section - Mobile Responsive */
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 600px) {
 
     .about-container {
         display: flex;
@@ -791,22 +791,32 @@ section {
 
     /* One project card per row */
     .projects-container {
+       display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: 15px;
         width: 100%;
-        grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
-        padding: 0;
+        padding: 5px 2px 15px;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
     }
-
+ .projects-container::-webkit-scrollbar {
+        display: none;
+    }
+.projects-container {
+        scrollbar-width: none;
+    }
     /* Project card */
     .project-card {
+        flex: 0 0 100%;
         width: 100%;
-        min-width: 0;
+        min-width: 100%;
         max-width: 100%;
         height: auto;
-        padding: 10px;
-        margin: 0;
-        border-radius: 14px;
         box-sizing: border-box;
+        scroll-snap-align: start;
     }
 
     /* Project image */
