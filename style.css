@@ -754,114 +754,52 @@ section {
 }
 
 /* Mobile Responsive Projects Section */
+
+/* Mobile Project Horizontal Slider */
 @media screen and (max-width: 600px) {
 
-    .projects {
-        min-height: auto;
-        padding: 35px 15px 45px;
-    }
+    #projects-content .projects-container {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
 
-    .projects-heading {
-        margin-bottom: 20px;
-    }
+        width: 100% !important;
+        overflow-x: scroll !important;
+        overflow-y: hidden !important;
 
-    .projects-heading h2 {
-        font-size: 30px;
-    }
+        gap: 15px !important;
+        padding: 10px 0 20px !important;
 
-    .projects-heading p {
-        font-size: 14px;
-        line-height: 1.5;
-    }
-
-    /* Project navigation tabs */
-    .project-tabs {
-        width: 100%;
-        max-width: 340px;
-        justify-content: space-between;
-        gap: 4px;
-        padding: 5px;
-        margin-bottom: 25px;
-    }
-
-    .tab-btn {
-        padding: 10px 12px;
-        font-size: 13px;
-    }
-
-    /* One project card per row */
-    .projects-container {
-       display: flex;
-        flex-direction: row;
-        overflow-x: auto;
-        overflow-y: hidden;
-        gap: 15px;
-        width: 100%;
-        padding: 5px 2px 15px;
         scroll-snap-type: x mandatory;
         scroll-behavior: smooth;
         -webkit-overflow-scrolling: touch;
-    }
- .projects-container::-webkit-scrollbar {
-        display: none;
-    }
-.projects-container {
         scrollbar-width: none;
     }
-    /* Project card */
-    .project-card {
-        flex: 0 0 100%;
-        width: 100%;
-        min-width: 100%;
-        max-width: 100%;
-        height: auto;
-        box-sizing: border-box;
-        scroll-snap-align: start;
+
+    #projects-content .projects-container::-webkit-scrollbar {
+        display: none;
     }
 
-    /* Project image */
-    .project-image {
-        width: 100%;
+    #projects-content .projects-container .project-card {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+
+        box-sizing: border-box !important;
+        scroll-snap-align: center;
+    }
+
+    #projects-content .project-image {
         height: 165px;
-        padding: 8px;
-        box-sizing: border-box;
     }
 
-    .project-card img {
+    #projects-content .project-card img {
         width: 100%;
         height: 100%;
         object-fit: contain;
     }
-
-    /* Project information */
-    .project-info {
-        padding: 15px 10px;
-    }
-
-    .project-info h3 {
-        font-size: 18px;
-        line-height: 1.4;
-        margin-bottom: 10px;
-    }
-
-    .project-info p {
-        font-size: 13px;
-        line-height: 1.6;
-        margin-bottom: 15px;
-    }
-
-    /* Project buttons */
-    .project-buttons {
-        gap: 8px;
-    }
-
-    .project-buttons a {
-        padding: 8px 12px;
-        font-size: 12px;
-    }
 }
-
-
 /* CONTACT SECTION */
 
 .contact {
