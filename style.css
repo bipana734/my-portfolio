@@ -733,26 +733,30 @@ section {
 }
 
 /* Mobile Responsive Projects Section */
-@media screen and (max-width: 768px) {
+
+@media screen and (max-width: 600px) {
 
     .projects-container {
         grid-template-columns: 1fr;
         gap: 20px;
-        padding: 0 15px;
+        padding: 0 16px;
+        width: 100%;
+        box-sizing: border-box;
     }
 
     .project-card {
         width: 100%;
         max-width: 100%;
         height: auto;
-        min-height: auto;
-        padding: 18px;
+        min-height: 0;
+        padding: 16px;
+        margin: 0;
         box-sizing: border-box;
     }
 
     .project-card img {
         width: 100%;
-        height: 180px;
+        height: 170px;
         object-fit: cover;
     }
 
@@ -762,11 +766,7 @@ section {
 
     .project-card p {
         font-size: 14px;
-        line-height: 1.5;
-    }
-
-    .project-card a {
-        font-size: 14px;
+        line-height: 1.6;
     }
 }
 
